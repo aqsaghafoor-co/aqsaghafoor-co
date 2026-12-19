@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Aqsa Ghafoor 👋
 
-<!--
-**aqsaghafoor-co/aqsaghafoor-co** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a freelance web developer who builds clean, modern, and responsive websites for small businesses and brands.
 
-Here are some ideas to get you started:
+## What I Do
+- Business and portfolio websites
+- Landing pages
+- E-commerce storefronts
+- Website fixes and improvements
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Let's Work Together
+- 📧 Email: aqsaghafoor.co@gmail.com
+- 🌐 Portfolio: https://thunderous-pony-28288e.netlify.app
+
+I'm currently open to new freelance projects. Feel free to get in touch.
