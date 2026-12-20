@@ -7,7 +7,7 @@
 
 ## Aqsa Ghafoor
 
-<sub>Pakistan 🇵🇰</sub>
+<sub>Pakistan</sub>
 
 </td>
 
@@ -17,7 +17,7 @@
 
 Fast websites, smart workflows, videos and visuals for growing businesses and brands.
 
-🟢 **Open for new freelance projects**
+![Status](https://img.shields.io/badge/Status-Open%20for%20new%20freelance%20projects-25D366?style=flat-square)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aqsaghafoor--co.github.io-F5C530?style=for-the-badge&logo=googlechrome&logoColor=14100D)](https://aqsaghafoor-co.github.io)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aqsaghafoor.co@gmail.com)
@@ -40,39 +40,43 @@ Fast websites, smart workflows, videos and visuals for growing businesses and br
 
 ---
 
-### 👋 About me
+### <img src="icon-about.svg" width="32" align="absmiddle"/> About me
 
 I take a rough idea and turn it into something real and easy to use. You tell me what you need, I share a first draft, and we improve it together.
 
 ---
 
-### 🛠️ What I do
+### <img src="icon-services.svg" width="32" align="absmiddle"/> What I do
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="icon-web.svg" width="56" align="left" alt="Web Development"/>
 
-#### 🌐 Web Development
+**Web Development**<br/>
 Landing pages, business sites and web apps that work on every screen.
 
 </td>
 <td width="50%" valign="top">
+<img src="icon-ai.svg" width="56" align="left" alt="AI Automation"/>
 
-#### 🤖 AI Automation
+**AI Automation**<br/>
 n8n workflows and chatbots that handle repetitive work for you.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="icon-video.svg" width="56" align="left" alt="Video Editing"/>
 
-#### 🎬 Video Editing
+**Video Editing**<br/>
 UGC ads, shorts and animation made to keep people watching.
 
 </td>
 <td width="50%" valign="top">
+<img src="icon-design.svg" width="56" align="left" alt="Graphic Design"/>
 
-#### 🎨 Graphic Design
+**Graphic Design**<br/>
 Logos, thumbnails and social posts with one consistent look.
 
 </td>
@@ -81,19 +85,24 @@ Logos, thumbnails and social posts with one consistent look.
 
 ---
 
-### 🚀 Featured websites
+### <img src="icon-websites.svg" width="32" align="absmiddle"/> Featured websites
 
 | Project | Description | Link |
 |---|---|---|
-| **Glassy** | Eyewear store with a clean hero section and shopping cart | [Live ↗](https://thunderous-pony-28288e.netlify.app) |
+| **Qadam** | Sneaker store with bold hero, pricing and size guide | [Live ↗](https://dulcet-gumdrop-d6bfad.netlify.app) |
 | **Zaiqa House** | Clean, mobile-friendly restaurant website | [Live ↗](https://meek-shortbread-740882.netlify.app) |
 | **QuickCart Pro** | Premium lifestyle e-commerce storefront | [Live ↗](https://soft-faun-c86fc1.netlify.app) |
-| **Qadam** | Sneaker store with bold hero, pricing and size guide | [Live ↗](https://dulcet-gumdrop-d6bfad.netlify.app) |
-
+| **Glassy** | Eyewear store with a clean hero section and shopping cart | [Live ↗](https://thunderous-pony-28288e.netlify.app) |
 ---
 
 <div align="center">
 
-**Send me your idea and deadline.** 📧 [aqsaghafoor.co@gmail.com](mailto:aqsaghafoor.co@gmail.com)
+<img src="icon-contact.svg" width="48" alt="Contact"/>
+
+### Let's work together
+
+Send me your idea and deadline.
+
+[aqsaghafoor.co@gmail.com](mailto:aqsaghafoor.co@gmail.com)
 
 </div>
