@@ -40,22 +40,22 @@ Fast websites, smart workflows, videos and visuals for growing businesses and br
 
 ---
 
-## 👩‍💻 About me
+## About me
 
 I take a rough idea and turn it into something real and easy to use. You tell me what you need, I share a first draft, and we improve it together.
 
 ---
 
-## ✨ What I do
+## What I do
 
 | | |
 |---|---|
-| **🌐 Web Development**<br/>Landing pages, business sites and web apps that work on every screen. | **🤖 AI Automation**<br/>n8n workflows and chatbots that handle repetitive work for you. |
-| **🎬 Video Editing**<br/>UGC ads, shorts and animation made to keep people watching. | **🎨 Graphic Design**<br/>Logos, thumbnails and social posts with one consistent look. |
+| **Web Development**<br/>Landing pages, business sites and web apps that work on every screen. | **AI Automation**<br/>n8n workflows and chatbots that handle repetitive work for you. |
+| **Video Editing**<br/>UGC ads, shorts and animation made to keep people watching. | **Graphic Design**<br/>Logos, thumbnails and social posts with one consistent look. |
 
 ---
 
-## 🚀 Featured websites
+## Featured websites
 
 | Project | Description | Link |
 |---|---|---|
@@ -68,7 +68,7 @@ I take a rough idea and turn it into something real and easy to use. You tell me
 
 <div align="center">
 
-## 🤝 Let's work together
+## Let's work together
 
 Send me your idea and deadline, and I will get back to you soon.
 
